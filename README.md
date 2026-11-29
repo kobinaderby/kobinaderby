@@ -6,7 +6,7 @@ I am a Mathematics and Statistics student at Grinnell College. Professionally, I
 
 - **[BSM Options Pricer](https://github.com/kobinaderby/bsm-options-pricer)**: Black-Scholes-Merton pricer, Greeks and an IV solver written from first principles, a live implied volatility surface, and a 10,000-path Monte Carlo study of delta hedging and the gap between implied and realized vol.
 - **[Realized Vol Forecasting](https://github.com/kobinaderby/realized-vol-forecasting)** *(in progress)*: comparing GARCH, HAR-RV and the VIX as forecasts of S&P 500 realized volatility.
-- **[ML - Markov Chord Generator](https://github.com/kobinaderby/realized-vol-forecasting)** *(in progress)*: building a real-time musical chord and bassline MIDI generator from training a hybrid model on chord progression data. 
+- **[ML - Markov Chord Generator](https://github.com/kobinaderby/ml-markov-chord-generator.git)** *(in progress)*: building a real-time musical chord and bassline MIDI generator from training a hybrid model on chord progression data. 
 - **[Print Go](https://tryprintgo.com)**: winner of Pioneer Weekend at Grinnell (fall 2026), with a team of five. A map that shows students the nearest printer from wherever they are.
 
 **Also:** I am a leader of Pioneer Capital Investments, Grinnell's student investment group.
